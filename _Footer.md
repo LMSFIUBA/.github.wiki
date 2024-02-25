@@ -1,4 +1,4 @@
-`<div style="display: flex; align-items: center;">
+`<div style="display: flex; align-items: center;text-align: right;">
     <div style="width: 20%;">
         <img src="https://github.com/LMSFIUBA/.github/blob/main/imgs/Logo/LogoFiuba.svg" height="100px">
     </div>
