@@ -1,5 +1,3 @@
-# Configuración de Python
-
 ## Clonar el repositorio y sincronizar con Visual Studio Code
 
 Descarga e instala Visual Studio Code desde aquí: [https://code.visualstudio.com/](https://code.visualstudio.com/)
