@@ -1,25 +1,33 @@
-# Bienvenido a la Wiki de [Nombre de tu organización/proyecto]
+# Guía de Instalación y Configuración
 
-Esta wiki es un recurso para obtener información y documentación sobre [descripción breve de tu organización/proyecto].
+¡Bienvenido a la Wiki de [Nombre de tu organización/proyecto]!
 
-## Contenidos
+En esta wiki, encontrarás guías paso a paso para instalar y configurar diferentes software y herramientas que pueden ser útiles para contribuir a nuestros proyectos.
 
-- [Sección 1: Descripción del proyecto](#sección-1-descripción-del-proyecto)
-- [Sección 2: Guías de uso](#sección-2-guías-de-uso)
-- [Sección 3: Contribuciones](#sección-3-contribuciones)
+## Instalación de Python
 
-## Sección 1: Descripción del proyecto
+1. **Descarga Python**: Ve al sitio web oficial de Python en [python.org](https://www.python.org/) y descarga la versión más reciente del instalador para tu sistema operativo.
 
-Aquí puedes proporcionar una descripción más detallada de tu proyecto u organización, incluyendo su propósito, objetivos, tecnologías utilizadas, etc.
+2. **Instalación**: Ejecuta el instalador descargado y sigue las instrucciones del asistente de instalación. Asegúrate de marcar la opción "Agregar Python al PATH" durante la instalación.
 
-## Sección 2: Guías de uso
+3. **Verificación**: Abre una terminal (o símbolo del sistema en Windows) y ejecuta `python --version` para verificar que Python se haya instalado correctamente.
 
-En esta sección, puedes incluir guías detalladas sobre cómo utilizar y trabajar con el proyecto. Esto puede incluir instrucciones de instalación, configuración, ejemplos de uso, etc.
+## Instalación de Fortran
 
-## Sección 3: Contribuciones
+1. **Descarga del compilador Fortran**: Dependiendo de tu sistema operativo, puedes descargar un compilador Fortran como GNU Fortran (gfortran) para sistemas Unix o Intel Fortran Compiler para Windows desde sus sitios web oficiales.
 
-Fomenta la contribución a tu proyecto proporcionando información sobre cómo los colaboradores pueden participar. Esto puede incluir pautas de contribución, información sobre cómo informar problemas (issues), cómo enviar solicitudes de extracción (pull requests), etc.
+2. **Instalación**: Sigue las instrucciones proporcionadas por el instalador para completar la instalación del compilador Fortran en tu sistema.
+
+3. **Verificación**: Abre una terminal y ejecuta `gfortran --version` o `ifort --version` para verificar que el compilador Fortran se haya instalado correctamente.
+
+## Configuración de Visual Studio Code
+
+1. **Descarga e instalación**: Ve al sitio web oficial de Visual Studio Code en [code.visualstudio.com](https://code.visualstudio.com/) y descarga el instalador para tu sistema operativo. Ejecuta el instalador y sigue las instrucciones.
+
+2. **Extensiones útiles**: Abre Visual Studio Code y navega hasta la sección de extensiones. Instala extensiones útiles para tu flujo de trabajo, como "Python" para soporte de Python, "Fortran" para soporte de Fortran, etc.
+
+3. **Configuración adicional**: Personaliza tu entorno de desarrollo según tus preferencias, por ejemplo, configurando atajos de teclado, temas, etc.
 
 ---
 
-¡Gracias por visitar nuestra Wiki! Esperamos que encuentres esta información útil para involucrarte y contribuir a nuestro proyecto.
+¡Esperamos que estas guías te sean útiles para comenzar a contribuir a nuestros proyectos! Si tienes alguna pregunta o encuentras algún problema, no dudes en consultar a nuestro equipo.
