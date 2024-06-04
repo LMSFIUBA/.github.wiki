@@ -22,6 +22,8 @@ Install the required components
 
 The following packages should have installed successfully. 
 > A common problem was observed in pycryptodome package. if this library was not installed succesfully, install this library using the anaconda prompt with the command: "Conda install pycryptodome"
+
 ![Instalar el CYGWIN1](https://github.com/LMSFIUBA/.github/blob/main/imgs/plaxispython/Slide4.JPG)
+
 ---
 
